@@ -1,6 +1,6 @@
 選外曲
 
-  // scarborough fair
+  // scarborough fair  
   //楽譜
   {
     NOTE_D4, NOTE_D4, NOTE_A4, NOTE_A4, NOTE_E4, NOTE_F4,
