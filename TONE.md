@@ -1,6 +1,7 @@
 選外曲
 
   // scarborough fair
+
   {
     NOTE_D4, NOTE_D4, NOTE_A4, NOTE_A4, NOTE_E4, NOTE_F4,
     NOTE_E4, NOTE_D4, NOTE_D3, NOTE_A4, NOTE_C5, NOTE_D5,
